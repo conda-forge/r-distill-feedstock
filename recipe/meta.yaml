@@ -3,7 +3,7 @@
 
 package:
   name: r-distill
-  version: {{ version|replace("-", "_") }}
+  version: '{{ version|replace("-", "_") }}'
 
 source:
   url:
@@ -12,7 +12,7 @@ source:
   sha256: 460f6866f1e95114840f1bec0b2594d7e09bda9e433b4b0d1797f6ee9b409d96
 
 build:
-  number: 2
+  number: 3
   noarch: generic
   rpaths:
     - lib/R/lib/
